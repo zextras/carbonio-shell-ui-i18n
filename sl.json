@@ -90,7 +90,8 @@
                 "errorDescription": "Presegli ste limit števila znakov. Prosimo, skrajšajte svoj tekst."
             }
         },
-        "send_auto_reply": "Pošlji avtomatski odgovor"
+        "send_auto_reply": "Pošlji avtomatski odgovor",
+        "invalid_option": "Neveljavna možnost"
     },
     "message": {
         "snackbar": {
@@ -211,7 +212,9 @@
             "theme_enabled": "Omogočeno",
             "theme_options": "Možnosti teme",
             "appearance": "Videz",
-            "privacy": "Zasebnost"
+            "privacy": "Zasebnost",
+            "language_error": "Trenutna vrednost ni prepoznana. Uporabniški vmesnik je preklopil na privzeti angleški jezik. Izberite veljavno možnost.",
+            "dark_mode_error": "Trenutna vrednost ni prepoznana. Uporabniški vmesnik je preklopil na privzeto sistemsko temo. Za spremembo teme izberite veljavno možnost."
         },
         "general_tab": "Splošno",
         "out_of_office": {
